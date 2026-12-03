@@ -45,3 +45,7 @@ Phase 1: one-time collection of fresher/entry-level Data Analyst postings
 Safe to run multiple times — postings are upserted on Adzuna's job ID, so
 re-running does not create duplicates; it only updates `last_seen_date` on
 postings still returned by the API.
+
+# Live link
+
+https://skillpulse-4gwfghheehbxy5rtsqjvur.streamlit.app/
